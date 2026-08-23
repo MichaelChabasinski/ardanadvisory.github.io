@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Éirim Advisory Group — Bookkeeping, payroll, tax, automation and AI engineering for Irish SMEs and startups. Dublin, Ireland. Fixed-fee packages. Family-founded.">
+<title>Éirim Advisory Group — Finance & Automation, Dublin</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag("js",new Date());gtag("config","G-XXXXXXXXXX");
+function trackCTA(l){gtag("event","cta_click",{event_category:"Engagement",event_label:l});}
+function trackForm(){gtag("event","form_submit",{event_category:"Contact",event_label:"Enquiry"});}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#FAF8F4;--ivory2:#F4F0E8;--ivory3:#EDE7D9;
+  --night:#0C131C;--night2:#121C29;--night3:#1A2736;
+  --gold:#B8892A;--gold2:#D4A84B;--gold3:#E8C97A;
+  --gold-light:rgba(184,137,42,0.10);--gold-line:rgba(184,137,42,0.18);
+  --ember:#C4542A;--forest:#1A7A6A;--forest-soft:rgba(26,122,106,0.10);
+  --ink:#1A1A1A;--ink2:#3A3A3A;--muted:#7A7265;--muted2:#A09488;
+  --line:rgba(184,137,42,0.14);
+  --shadow-lg:0 12px 80px rgba(12,19,28,0.16);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{background:var(--ivory);color:var(--ink);font-family:"DM Sans",sans-serif;font-weight:300;line-height:1.7;overflow-x:hidden;}
+a{text-decoration:none;color:inherit;}
+button{font-family:inherit;}
+body::after{content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.02'/%3E%3C/svg%3E");opacity:.5;}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;}
+  html{scroll-behavior:auto;}
+}
+.label{display:inline-flex;align-items:center;gap:.6rem;font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500;}
+.label::before{content:"";width:18px;height:1px;background:var(--gold);}
+h2{font-family:"Playfair Display",serif;font-size:clamp(2.1rem,3.6vw,3.4rem);font-weight:500;line-height:1.12;letter-spacing:-.02em;}
+h2 em{font-style:italic;color:var(--gold);}
+.section-intro{color:var(--muted);font-size:.95rem;max-width:560px;line-height:1.85;}
+section{padding:6.5rem 5%;position:relative;}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:600;display:flex;align-items:center;justify-content:space-between;
+  padding:1.3rem 5%;background:rgba(12,19,28,0);border-bottom:1px solid transparent;transition:all .3s;}
+nav.scrolled{padding:.85rem 5%;background:rgba(12,19,28,0.92);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid rgba(184,137,42,0.15);}
+nav.light{background:rgba(250,248,244,0.94);border-bottom:1px solid var(--line);}
+.nav-logo{display:flex;align-items:center;gap:.85rem;}
+.nav-mark{width:34px;height:34px;flex-shrink:0;}
+.nav-name{font-family:"Playfair Display",serif;font-size:1.2rem;font-weight:600;color:var(--ivory);line-height:1;transition:color .3s;}
+nav.light .nav-name{color:var(--ink);}
+.nav-name span{color:var(--gold2);}
+.nav-sub{font-size:.5rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(250,248,244,.45);transition:color .3s;}
+nav.light .nav-sub{color:var(--muted);}
+.nav-links{display:flex;gap:1.7rem;list-style:none;}
+.nav-links a{font-size:.7rem;letter-spacing:.09em;text-transform:uppercase;color:rgba(250,248,244,.6);transition:color .2s;}
+nav.light .nav-links a{color:var(--muted);}
+.nav-links a:hover{color:var(--gold2);}
+.nav-cta{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;font-weight:500;padding:.55rem 1.4rem;
+  background:var(--gold);color:var(--night);border:none;cursor:pointer;transition:all .22s;}
+.nav-cta:hover{background:var(--gold3);}
+
+/* ── HERO: THE PIPELINE ── */
+.hero{min-height:100vh;background:
+  radial-gradient(ellipse 60% 45% at 78% 18%, rgba(184,137,42,0.09) 0%, transparent 60%),
+  radial-gradient(ellipse 45% 55% at 12% 85%, rgba(26,122,106,0.08) 0%, transparent 55%),
+  linear-gradient(168deg, var(--night) 0%, var(--night2) 55%, #14231E 100%);
+  color:var(--ivory);display:flex;flex-direction:column;justify-content:center;
+  padding:8.5rem 5% 4.5rem;position:relative;overflow:hidden;}
+.hero-grid-bg{position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(184,137,42,0.045) 1px,transparent 1px),linear-gradient(90deg,rgba(184,137,42,0.045) 1px,transparent 1px);
+  background-size:52px 52px;mask-image:radial-gradient(ellipse 75% 70% at 50% 40%,black 0%,transparent 85%);}
+.hero-top{position:relative;z-index:2;max-width:1200px;}
+.hero-eyebrow{opacity:0;animation:fadeUp .7s ease forwards .15s;margin-bottom:1.8rem;}
+.hero-eyebrow.label{color:var(--gold2);}
+.hero-h1{font-family:"Playfair Display",serif;font-size:clamp(3rem,6.4vw,6rem);font-weight:500;line-height:1.04;letter-spacing:-.02em;
+  margin-bottom:1.6rem;opacity:0;animation:fadeUp .9s ease forwards .35s;}
+.hero-h1 em{font-style:italic;color:var(--gold2);}
+.hero-h1 strong{font-weight:700;}
+.hero-sub{display:flex;gap:3rem;align-items:flex-start;flex-wrap:wrap;margin-bottom:1rem;opacity:0;animation:fadeUp .9s ease forwards .55s;}
+.hero-desc{font-size:1rem;color:rgba(250,248,244,.55);line-height:1.85;max-width:520px;}
+.hero-desc strong{color:rgba(250,248,244,.85);font-weight:500;}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;padding-top:.4rem;}
+.btn-gold{background:var(--gold);color:var(--night);padding:.95rem 2.2rem;font-size:.76rem;font-weight:600;
+  letter-spacing:.1em;text-transform:uppercase;border:none;cursor:pointer;transition:all .25s;display:inline-block;}
+.btn-gold:hover{background:var(--gold3);transform:translateY(-2px);}
+.btn-ghost{border:1px solid rgba(250,248,244,.3);color:rgba(250,248,244,.85);padding:.95rem 2.2rem;font-size:.76rem;
+  letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .25s;display:inline-block;background:transparent;}
+.btn-ghost:hover{border-color:var(--gold2);color:var(--gold2);}
+
+/* pipeline */
+.pipeline{position:relative;z-index:2;margin-top:4.5rem;opacity:0;animation:fadeUp 1s ease forwards .9s;}
+.pipe-track{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative;}
+.pipe-line{position:absolute;top:33px;left:8%;right:8%;height:2px;background:rgba(250,248,244,.07);overflow:hidden;}
+.pipe-line::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,var(--gold2) 40%,var(--gold3) 50%,var(--gold2) 60%,transparent);
+  width:34%;animation:flow 3.2s linear infinite;}
+@keyframes flow{from{transform:translateX(-110%);}to{transform:translateX(420%);}}
+.pipe-node{display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;padding:0 .8rem;}
+.pipe-dot{width:66px;height:66px;border-radius:50%;border:1px solid rgba(184,137,42,.35);background:rgba(12,19,28,.85);
+  display:flex;align-items:center;justify-content:center;color:var(--gold2);position:relative;z-index:1;transition:all .3s;}
+.pipe-node:hover .pipe-dot{border-color:var(--gold2);box-shadow:0 0 30px rgba(184,137,42,.25);transform:translateY(-4px);}
+.pipe-dot::after{content:"";position:absolute;inset:-7px;border-radius:50%;border:1px solid rgba(184,137,42,.12);}
+.pipe-name{font-family:"Playfair Display",serif;font-size:.95rem;font-weight:600;color:var(--ivory);margin-top:1.1rem;}
+.pipe-desc{font-size:.68rem;color:rgba(250,248,244,.4);line-height:1.6;margin-top:.25rem;max-width:170px;}
+.pipe-tag{margin-top:.6rem;font-size:.55rem;letter-spacing:.16em;text-transform:uppercase;color:var(--forest);
+  border:1px solid rgba(26,122,106,.35);padding:.18rem .6rem;opacity:0;animation:fadeIn .5s ease forwards;}
+.pipe-node:nth-child(2) .pipe-tag{animation-delay:1.4s;}
+.pipe-node:nth-child(3) .pipe-tag{animation-delay:1.9s;}
+.pipe-node:nth-child(4) .pipe-tag{animation-delay:2.4s;}
+.pipe-node:nth-child(5) .pipe-tag{animation-delay:2.9s;}
+.pipe-node:nth-child(6) .pipe-tag{animation-delay:3.4s;}
+.hero-proof{position:relative;z-index:2;display:flex;gap:0;margin-top:4rem;border-top:1px solid rgba(184,137,42,.15);
+  opacity:0;animation:fadeUp 1s ease forwards 1.2s;flex-wrap:wrap;}
+.hp-item{flex:1;min-width:150px;padding:1.4rem 1.5rem 0;border-right:1px solid rgba(184,137,42,.1);}
+.hp-item:last-child{border-right:none;}
+.hp-num{font-family:"Playfair Display",serif;font-size:1.9rem;font-weight:600;color:var(--gold2);line-height:1;}
+.hp-lbl{font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(250,248,244,.38);margin-top:.3rem;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fadeIn{to{opacity:1;}}
+@keyframes pulseGold{0%,100%{opacity:1;}50%{opacity:.4;}}
+
+/* ── DIVISION TABS ── */
+.divisions{background:var(--ivory);}
+.div-head{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:flex-end;margin-bottom:3rem;}
+.tabbar{display:flex;gap:0;border:1px solid var(--line);background:var(--ivory2);margin-bottom:2.5rem;flex-wrap:wrap;}
+.tabbtn{flex:1;min-width:180px;padding:1.15rem 1rem;background:transparent;border:none;cursor:pointer;text-align:left;
+  border-right:1px solid var(--line);transition:background .25s;position:relative;}
+.tabbtn:last-child{border-right:none;}
+.tabbtn::after{content:"";position:absolute;bottom:0;left:0;right:0;height:2.5px;background:transparent;transition:background .25s;}
+.tabbtn .t-kicker{display:block;font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted2);font-weight:500;margin-bottom:.2rem;}
+.tabbtn .t-name{display:block;font-family:"Playfair Display",serif;font-size:1.12rem;font-weight:600;color:var(--ink);}
+.tabbtn .t-sub{display:block;font-size:.68rem;color:var(--muted);margin-top:.15rem;}
+.tabbtn:hover{background:#fff;}
+.tabbtn.active{background:#fff;}
+.tabbtn.active[data-accent="gold"]::after{background:var(--gold);}
+.tabbtn.active[data-accent="forest"]::after{background:var(--forest);}
+.tabbtn.active[data-accent="ember"]::after{background:var(--ember);}
+.tabpanel{display:none;}
+.tabpanel.active{display:block;animation:fadeUp .45s ease;}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:var(--line);border:1px solid var(--line);}
+.svc{background:var(--ivory);padding:2rem 1.9rem;position:relative;overflow:hidden;transition:background .25s;}
+.svc:hover{background:#fff;}
+.svc::after{content:"";position:absolute;bottom:0;left:0;width:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--gold3));transition:width .4s;}
+.svc:hover::after{width:100%;}
+.svc.forest::after{background:linear-gradient(90deg,var(--forest),#4BA593);}
+.svc.ember::after{background:linear-gradient(90deg,var(--ember),#E08A63);}
+.svc-icon{width:34px;height:34px;border:1px solid var(--gold-line);display:flex;align-items:center;justify-content:center;margin-bottom:1.2rem;color:var(--gold);}
+.svc.forest .svc-icon{color:var(--forest);border-color:rgba(26,122,106,.22);}
+.svc.ember .svc-icon{color:var(--ember);border-color:rgba(196,84,42,.25);}
+.svc h3{font-family:"Playfair Display",serif;font-size:1.05rem;font-weight:600;margin-bottom:.5rem;}
+.svc p{font-size:.81rem;color:var(--muted);line-height:1.72;}
+.svc .svc-tags{margin-top:.9rem;display:flex;flex-wrap:wrap;gap:.3rem;}
+.svc .tg{font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;padding:.16rem .55rem;border:1px solid var(--line);color:var(--muted2);}
+/* ── SHOWCASE (dashboard + app combined) ── */
+.showcase{background:linear-gradient(180deg,var(--night) 0%,var(--night2) 100%);color:var(--ivory);overflow:hidden;}
+.showcase h2{color:var(--ivory);}
+.showcase h2 em{color:var(--gold2);}
+.show-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:5rem;align-items:center;margin-top:3.5rem;}
+.show-grid.rev{direction:rtl;}
+.show-grid.rev>*{direction:ltr;}
+.show-feat{display:flex;gap:1rem;align-items:flex-start;padding:1rem 0;border-bottom:1px solid rgba(184,137,42,.12);}
+.show-feat:last-of-type{border:none;}
+.show-ic{flex-shrink:0;width:34px;height:34px;border:1px solid rgba(184,137,42,.3);display:flex;align-items:center;justify-content:center;color:var(--gold2);margin-top:.1rem;}
+.show-feat h4{font-family:"Playfair Display",serif;font-size:1rem;font-weight:600;color:var(--ivory);margin-bottom:.2rem;}
+.show-feat p{font-size:.8rem;color:rgba(250,248,244,.5);line-height:1.7;}
+.chart-panel{background:rgba(255,255,255,0.04);border:1px solid rgba(184,137,42,0.2);padding:1.7rem;position:relative;overflow:hidden;box-shadow:var(--shadow-lg);}
+.chart-panel::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.5;}
+.cp-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1.4rem;}
+.cp-k{font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(250,248,244,0.32);margin-bottom:.35rem;}
+.cp-val{font-family:"Playfair Display",serif;font-size:2.1rem;font-weight:500;color:var(--gold2);}
+.cp-sub{font-size:.7rem;color:#4BA593;margin-top:.1rem;}
+.cp-legend{display:flex;flex-direction:column;gap:.3rem;align-items:flex-end;}
+.cp-legend span{font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(250,248,244,0.4);display:flex;align-items:center;gap:.5rem;}
+.cp-legend span::before{content:"";width:12px;height:2px;background:currentColor;}
+.cp-legend .gl{color:var(--gold);}
+.cp-legend .fl{color:#4BA593;}
+.main-chart-svg{width:100%;height:140px;display:block;}
+.kpi-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.05);margin-top:1rem;}
+.kpi-cell{background:rgba(12,19,28,0.8);padding:.95rem;}
+.kpi-v{font-family:"Playfair Display",serif;font-size:1.4rem;font-weight:500;color:var(--ivory);line-height:1;margin-bottom:.15rem;}
+.kpi-l{font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,248,244,0.35);}
+.kpi-d{font-size:.66rem;color:#4BA593;margin-top:.12rem;}
+.sc{background:rgba(12,19,28,0.8);padding:.8rem 1rem;display:flex;justify-content:space-between;align-items:center;margin-top:1px;}
+.sc-lbl{font-size:.74rem;color:rgba(250,248,244,0.45);}
+.sc-val{font-size:.78rem;color:var(--ivory);}
+.sc-val.up{color:#4BA593;}
+.sc-val.gold{color:var(--gold2);}
+/* phone */
+.app-phone-wrap{display:flex;justify-content:center;position:relative;}
+.app-phone-wrap::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(184,137,42,0.12),transparent 70%);}
+.app-phone{position:relative;z-index:1;width:262px;height:545px;background:var(--night);border-radius:38px;
+  border:1px solid rgba(184,137,42,0.4);box-shadow:var(--shadow-lg),0 0 0 8px rgba(8,13,19,0.9);padding:13px;transform:rotate(-4deg);transition:transform .5s;}
+.app-phone:hover{transform:rotate(0deg) translateY(-6px);}
+.app-screen{width:100%;height:100%;background:linear-gradient(180deg,#111D2B 0%,#0C131C 100%);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;}
+.app-topbar{padding:1.05rem 1.05rem .65rem;display:flex;justify-content:space-between;align-items:center;}
+.app-brand{font-family:"Playfair Display",serif;font-size:.92rem;font-weight:600;color:var(--ivory);}
+.app-brand span{color:var(--gold2);}
+.app-avatar{width:23px;height:23px;border-radius:50%;background:var(--gold-light);border:1px solid var(--gold-line);}
+.app-card{margin:0 .95rem .75rem;background:rgba(255,255,255,0.045);border:1px solid rgba(184,137,42,0.2);border-radius:12px;padding:.85rem .95rem;}
+.app-card-lbl{font-size:.5rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(250,248,244,0.35);margin-bottom:.25rem;}
+.app-card-val{font-family:"Playfair Display",serif;font-size:1.3rem;font-weight:600;color:var(--gold2);line-height:1;}
+.app-card-sub{font-size:.58rem;color:#4BA593;margin-top:.18rem;}
+.app-row{display:flex;justify-content:space-between;align-items:center;margin:0 .95rem .5rem;padding:.55rem .75rem;
+  background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;}
+.app-row-name{font-size:.62rem;color:rgba(250,248,244,0.7);}
+.app-row-amt{font-size:.62rem;color:var(--ivory);}
+.app-row-ok{font-size:.54rem;color:#4BA593;}
+.app-scanbtn{margin:auto .95rem 1rem;padding:.72rem;border-radius:12px;background:linear-gradient(90deg,var(--gold),var(--gold2));
+  text-align:center;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--night);font-weight:600;}
+.pilot-badge{display:inline-flex;align-items:center;gap:.5rem;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--gold2);border:1px solid rgba(184,137,42,.35);padding:.32rem .95rem;margin-bottom:1.3rem;font-weight:500;}
+.pilot-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold2);animation:pulseGold 2s infinite;}
+
+/* ── PROOF ── */
+.proof{background:var(--ivory2);}
+.proof-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem;}
+.testimonial{background:var(--ivory);border:1px solid var(--line);border-left:3px solid var(--gold);padding:2rem 2.1rem;position:relative;}
+.test-quote{font-family:"Cormorant Garamond",serif;font-size:1.15rem;font-style:italic;font-weight:300;color:var(--ink2);line-height:1.7;margin-bottom:1.2rem;}
+.test-author{display:flex;align-items:center;gap:.9rem;}
+.test-avatar{width:38px;height:38px;border-radius:50%;background:var(--gold-light);border:1px solid var(--gold-line);
+  display:flex;align-items:center;justify-content:center;font-family:"Playfair Display",serif;font-size:1rem;font-weight:600;color:var(--gold);}
+.test-name{font-weight:500;font-size:.84rem;color:var(--ink);}
+.test-role{font-size:.7rem;color:var(--muted);}
+.client-strip{display:flex;flex-wrap:wrap;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:1.5rem;}
+.client-chip{flex:1;min-width:210px;background:var(--ivory);padding:1.4rem 1.6rem;display:flex;flex-direction:column;gap:.15rem;transition:background .25s;}
+.client-chip:hover{background:#fff;}
+.cc-sector{font-size:.56rem;letter-spacing:.18em;text-transform:uppercase;color:var(--forest);font-weight:500;}
+.cc-name{font-family:"Playfair Display",serif;font-size:1.02rem;font-weight:600;color:var(--ink);}
+.cc-svc{font-size:.66rem;color:var(--muted2);}
+
+/* ── PACKAGES ── */
+.packages-section{background:var(--ivory);}
+.pkg-note{display:flex;align-items:flex-start;gap:1.1rem;padding:1.3rem 1.8rem;background:var(--ivory2);
+  border:1px solid var(--line);border-left:3px solid var(--gold);font-size:.85rem;color:var(--muted);line-height:1.75;margin:2.5rem 0;}
+.pkg-note strong{color:var(--gold);font-weight:500;}
+.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5px;background:var(--line);border:1px solid var(--line);}
+.pkg{background:var(--ivory);padding:2.3rem 2.1rem;position:relative;transition:background .25s;}
+.pkg:hover{background:#fff;}
+.pkg.featured{background:#fff;border-top:2.5px solid var(--gold);}
+.pkg-badge{position:absolute;top:-1px;left:50%;transform:translateX(-50%);font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;background:var(--gold);color:var(--night);padding:.2rem .85rem;font-weight:600;}
+.pkg-tier{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:.35rem;}
+.pkg-tier.forest{color:var(--forest);}
+.pkg-tier.ember{color:var(--ember);}
+.pkg-name{font-family:"Playfair Display",serif;font-size:1.5rem;font-weight:500;margin-bottom:.3rem;}
+.pkg-who{font-size:.79rem;color:var(--muted);margin-bottom:1.3rem;padding-bottom:1.3rem;border-bottom:1px solid var(--line);line-height:1.6;}
+.pkg-feats{list-style:none;font-size:.8rem;color:var(--muted);}
+.pkg-feats li{padding:.36rem 0;border-bottom:1px solid rgba(184,137,42,0.06);display:flex;align-items:flex-start;gap:.6rem;line-height:1.5;}
+.pkg-feats li::before{content:"—";color:var(--gold);flex-shrink:0;font-size:.8rem;}
+.pkg-feats.forest li::before{color:var(--forest);}
+.pkg-feats.ember li::before{color:var(--ember);}
+.pkg-cta{display:block;text-align:center;margin-top:1.6rem;padding:.75rem;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;border:1.5px solid var(--night);color:var(--night);font-weight:500;transition:all .22s;}
+.pkg-cta:hover{background:var(--night);color:var(--ivory);}
+.pkg-final{text-align:center;padding:2.8rem 2rem;background:var(--night);border:1px solid rgba(184,137,42,0.15);margin-top:2.5rem;}
+.pkg-final h3{font-family:"Playfair Display",serif;font-size:1.55rem;font-weight:400;color:var(--ivory);margin-bottom:.6rem;}
+.pkg-final h3 em{font-style:italic;color:var(--gold2);}
+.pkg-final p{color:rgba(250,248,244,0.5);font-size:.86rem;margin-bottom:1.6rem;line-height:1.7;}
+
+/* ── WHY + ABOUT combined ── */
+.firm{background:var(--night);color:var(--ivory);}
+.firm h2{color:var(--ivory);}
+.firm h2 em{color:var(--gold2);}
+.firm-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:5rem;align-items:start;margin-top:3rem;}
+.firm-body{font-size:.9rem;color:rgba(250,248,244,0.55);line-height:1.85;}
+.firm-body p{margin-bottom:1rem;}
+.firm-body strong{color:rgba(250,248,244,0.9);font-weight:500;}
+.brand-meaning{margin:1.8rem 0;padding:1.4rem 1.7rem;background:rgba(184,137,42,0.06);border:1px solid rgba(184,137,42,0.18);border-left:3px solid var(--gold);}
+.ard-word{font-family:"Cormorant Garamond",serif;font-size:2rem;font-style:italic;font-weight:300;color:var(--gold2);display:block;margin-bottom:.25rem;}
+.ard-def{font-size:.76rem;color:rgba(250,248,244,0.5);}
+.pillar-mini{display:flex;gap:1rem;align-items:flex-start;padding:1rem 0;border-bottom:1px solid rgba(184,137,42,.1);}
+.pillar-mini:last-of-type{border:none;}
+.pm-ic{flex-shrink:0;width:30px;height:30px;border:1px solid rgba(184,137,42,.3);display:flex;align-items:center;justify-content:center;color:var(--gold2);margin-top:.1rem;}
+.pillar-mini h4{font-family:"Playfair Display",serif;font-size:.95rem;font-weight:600;color:var(--ivory);margin-bottom:.15rem;}
+.pillar-mini p{font-size:.78rem;color:rgba(250,248,244,.48);line-height:1.65;}
+.director-card{background:rgba(255,255,255,0.04);border:1px solid rgba(184,137,42,0.15);padding:1.6rem;position:relative;margin-bottom:1.3rem;}
+.director-card::before{content:"";position:absolute;top:0;left:0;width:3px;height:100%;background:var(--gold);}
+.director-header{display:flex;align-items:center;gap:1rem;margin-bottom:.8rem;}
+.director-av{width:48px;height:48px;border-radius:50%;background:rgba(184,137,42,0.12);border:1px solid rgba(184,137,42,0.25);
+  display:flex;align-items:center;justify-content:center;font-family:"Playfair Display",serif;font-size:1.35rem;font-weight:600;color:var(--gold2);flex-shrink:0;}
+.director-av.forest{color:#4BA593;background:var(--forest-soft);border-color:rgba(26,122,106,0.3);}
+.director-name{font-family:"Playfair Display",serif;font-size:1.04rem;font-weight:600;color:var(--ivory);}
+.director-role{font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin-top:.1rem;}
+.director-role.forest{color:#4BA593;}
+.director-body{font-size:.8rem;color:rgba(250,248,244,0.52);line-height:1.72;}
+.cert-strip{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem;}
+.cert{background:rgba(255,255,255,0.04);border:1px solid rgba(184,137,42,0.18);padding:.55rem 1rem;font-size:.68rem;color:rgba(250,248,244,.6);}
+.cert b{color:var(--gold2);font-weight:500;}
+
+/* ── CONTACT ── */
+.contact-section{background:var(--ivory);}
+.contact-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:5rem;align-items:start;margin-top:2.5rem;}
+.contact-detail{display:flex;align-items:flex-start;gap:1rem;padding:.85rem 0;border-bottom:1px solid var(--line);font-size:.82rem;}
+.contact-detail:last-of-type{border:none;}
+.cd-ic{color:var(--gold);flex-shrink:0;margin-top:.12rem;}
+.contact-detail span{color:var(--muted);}
+.contact-detail strong{color:var(--ink);font-weight:500;}
+.contact-form{display:flex;flex-direction:column;gap:.85rem;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.85rem;}
+.form-group{display:flex;flex-direction:column;gap:.3rem;}
+.form-group label{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted2);font-weight:500;}
+.form-group input,.form-group select,.form-group textarea{background:var(--ivory2);border:1.5px solid var(--line);color:var(--ink);
+  padding:.7rem 1rem;font-family:"DM Sans",sans-serif;font-size:.85rem;font-weight:300;outline:none;transition:all .2s;width:100%;border-radius:0;-webkit-appearance:none;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--gold);background:#fff;}
+.form-group textarea{min-height:96px;resize:vertical;}
+.form-btn{align-self:flex-start;background:var(--night);color:var(--ivory);border:none;padding:.9rem 2.2rem;
+  font-size:.76rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;margin-top:.3rem;transition:background .22s;}
+.form-btn:hover{background:var(--gold);color:var(--night);}
+footer{background:var(--night2);border-top:1px solid rgba(184,137,42,0.12);padding:2.1rem 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.2rem;}
+.footer-name{font-family:"Playfair Display",serif;font-size:1.15rem;font-weight:600;color:var(--ivory);}
+.footer-name span{color:var(--gold);}
+.footer-sub{font-size:.6rem;color:rgba(250,248,244,0.3);margin-top:.15rem;}
+.footer-links{display:flex;gap:1.4rem;list-style:none;}
+.footer-links a{font-size:.7rem;color:rgba(250,248,244,0.35);transition:color .2s;}
+.footer-links a:hover{color:var(--gold);}
+.footer-copy{font-size:.63rem;color:rgba(250,248,244,0.3);text-align:right;line-height:1.6;}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+@keyframes drawPath{to{stroke-dashoffset:0;}}
+@media(max-width:960px){
+  .nav-links{display:none;}
+  .pipe-track{grid-template-columns:1fr;gap:1.6rem;}
+  .pipe-line{display:none;}
+  .pipe-node{flex-direction:row;text-align:left;gap:1.2rem;}
+  .pipe-node .pipe-dot{width:54px;height:54px;flex-shrink:0;}
+  .pipe-name{margin-top:0;}
+  .div-head,.show-grid,.proof-grid,.firm-grid,.contact-grid{grid-template-columns:1fr;gap:2.5rem;}
+  .svc-grid{grid-template-columns:1fr 1fr;}
+  .pkg-grid{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+  .footer-copy{text-align:left;}
+}
+@media(max-width:580px){
+  .svc-grid{grid-template-columns:1fr;}
+  section{padding:4.5rem 5%;}
+  .app-phone{width:238px;height:495px;}
+  .hp-item{min-width:45%;}
+}
+
+/* ── CINEMATIC HERO ── */
+.cine{min-height:100vh;background:
+  radial-gradient(ellipse 60% 45% at 78% 15%, rgba(184,137,42,0.10) 0%, transparent 60%),
+  radial-gradient(ellipse 45% 55% at 10% 90%, rgba(26,122,106,0.08) 0%, transparent 55%),
+  linear-gradient(168deg,var(--night) 0%,var(--night2) 55%,#14231E 100%);
+  color:var(--ivory);display:flex;flex-direction:column;justify-content:center;align-items:center;
+  padding:7.5rem 5% 4rem;position:relative;overflow:hidden;}
+.cine-bg{position:absolute;inset:0;pointer-events:none;}
+.cine-grid{position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(184,137,42,0.045) 1px,transparent 1px),linear-gradient(90deg,rgba(184,137,42,0.045) 1px,transparent 1px);
+  background-size:52px 52px;mask-image:radial-gradient(ellipse 75% 70% at 50% 42%,black 0%,transparent 85%);}
+.cine-stage{position:relative;width:min(1040px,100%);height:420px;z-index:2;}
+.beams{position:absolute;inset:0;width:100%;height:100%;}
+.beams path{stroke-dasharray:170;stroke-dashoffset:170;opacity:0;}
+.play #beam1{animation:beamDraw .55s ease forwards 3.1s;}
+.play #beam2{animation:beamDraw .55s ease forwards 5.2s;}
+@keyframes beamDraw{0%{stroke-dashoffset:170;opacity:1;}100%{stroke-dashoffset:0;opacity:1;}}
+.set{position:absolute;top:0;display:flex;flex-direction:column;align-items:center;gap:1rem;}
+.phone-set{left:2%;width:220px;opacity:0;transform:translateY(40px);}
+.play .phone-set{animation:setIn .8s cubic-bezier(.2,.8,.25,1) forwards .4s;}
+.ledger-set{left:50%;transform:translateX(-50%) translateY(40px);width:270px;opacity:0;}
+.play .ledger-set{animation:setInC .8s cubic-bezier(.2,.8,.25,1) forwards 3.3s;}
+.dash-set{right:2%;width:270px;opacity:0;transform:translateY(40px);}
+.play .dash-set{animation:setIn .8s cubic-bezier(.2,.8,.25,1) forwards 5.4s;}
+@keyframes setIn{to{opacity:1;transform:translateY(0);}}
+@keyframes setInC{to{opacity:1;transform:translateX(-50%) translateY(0);}}
+.set-lbl{font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(250,248,244,.4);}
+/* phone */
+.cine-phone{width:172px;height:340px;background:var(--night);border-radius:28px;border:1px solid rgba(184,137,42,.45);
+  box-shadow:0 18px 60px rgba(0,0,0,.5),0 0 0 6px rgba(8,13,19,.9);padding:9px;}
+.cine-screen{width:100%;height:100%;background:linear-gradient(180deg,#111D2B,#0C131C);border-radius:20px;overflow:hidden;position:relative;display:flex;flex-direction:column;}
+.cam-top{display:flex;align-items:center;gap:.4rem;padding:.7rem .8rem .4rem;}
+.cam-dot{width:6px;height:6px;border-radius:50%;background:var(--ember);animation:pulseGold 1.6s infinite;}
+.cam-lbl{font-size:.5rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(250,248,244,.5);}
+.viewfinder{flex:1;margin:.4rem .7rem;position:relative;display:flex;align-items:center;justify-content:center;}
+.vf-corner{position:absolute;width:16px;height:16px;border:2px solid var(--gold2);}
+.vf-corner.tl{top:0;left:0;border-right:none;border-bottom:none;}
+.vf-corner.tr{top:0;right:0;border-left:none;border-bottom:none;}
+.vf-corner.bl{bottom:0;left:0;border-right:none;border-top:none;}
+.vf-corner.br{bottom:0;right:0;border-left:none;border-top:none;}
+.mini-receipt{width:78%;background:#F6F2E9;border-radius:4px;padding:.9rem .7rem;display:flex;flex-direction:column;gap:.45rem;
+  transform:rotate(-3deg);box-shadow:0 6px 18px rgba(0,0,0,.35);}
+.mr-line{height:5px;border-radius:2px;background:#C9C2B4;}
+.mr-line.gold{background:var(--gold);}
+.w40{width:40%;}.w50{width:50%;}.w60{width:60%;}.w70{width:70%;}.w80{width:80%;}
+.scanline{position:absolute;left:6%;right:6%;height:2px;background:linear-gradient(90deg,transparent,var(--gold3),transparent);
+  top:12%;opacity:0;box-shadow:0 0 14px rgba(232,201,122,.8);}
+.play .scanline{animation:scan 1s ease-in-out 2 alternate 1.9s;}
+@keyframes scan{0%{opacity:1;top:12%;}100%{opacity:1;top:85%;}}
+.shutter-btn{width:34px;height:34px;border-radius:50%;border:2px solid rgba(250,248,244,.5);margin:.5rem auto .8rem;position:relative;}
+.shutter-btn::after{content:"";position:absolute;inset:4px;border-radius:50%;background:rgba(250,248,244,.85);}
+.play .shutter-btn::after{animation:shutterPress .25s ease 1.55s;}
+@keyframes shutterPress{50%{transform:scale(.7);background:var(--gold2);}}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;border-radius:20px;}
+.play .flash{animation:flashPop .4s ease 1.6s;}
+@keyframes flashPop{0%{opacity:0;}25%{opacity:.9;}100%{opacity:0;}}
+/* chips */
+.chip{position:absolute;left:150px;font-size:.6rem;letter-spacing:.06em;color:var(--night);background:linear-gradient(90deg,var(--gold2),var(--gold3));
+  padding:.3rem .7rem;border-radius:20px;font-weight:600;opacity:0;white-space:nowrap;box-shadow:0 6px 20px rgba(184,137,42,.35);}
+.chip1{top:88px;}
+.chip2{top:128px;}
+.chip3{top:168px;}
+.play .chip1{animation:chipFly 1.15s cubic-bezier(.3,.7,.3,1) forwards 2.55s;}
+.play .chip2{animation:chipFly 1.15s cubic-bezier(.3,.7,.3,1) forwards 2.75s;}
+.play .chip3{animation:chipFly 1.15s cubic-bezier(.3,.7,.3,1) forwards 2.95s;}
+@keyframes chipFly{0%{opacity:0;transform:translateX(0) scale(.8);}18%{opacity:1;transform:translateX(12px) scale(1);}80%{opacity:1;}100%{opacity:0;transform:translateX(300px) scale(.85);}}
+/* cards */
+.cine-card{width:100%;background:rgba(255,255,255,.045);border:1px solid rgba(184,137,42,.28);padding:1.1rem 1.15rem;
+  box-shadow:0 18px 60px rgba(0,0,0,.45);position:relative;backdrop-filter:blur(6px);}
+.cc-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:.8rem;}
+.cc-title{font-family:"Playfair Display",serif;font-size:.95rem;font-weight:600;color:var(--ivory);}
+.cc-live{font-size:.52rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(250,248,244,.4);}
+.cc-live.live{color:#4BA593;}
+.led-row{display:flex;justify-content:space-between;font-size:.68rem;color:rgba(250,248,244,.65);padding:.42rem .1rem;
+  border-bottom:1px solid rgba(255,255,255,.07);opacity:0;transform:translateX(14px);}
+.led-row span:last-child{color:var(--ivory);}
+.play .lr1{animation:rowIn .45s ease forwards 3.75s;}
+.play .lr2{animation:rowIn .45s ease forwards 3.95s;}
+.play .lr3{animation:rowIn .45s ease forwards 4.15s;}
+.play .lr4{animation:rowIn .45s ease forwards 4.35s;}
+.led-total{display:flex;justify-content:space-between;font-size:.72rem;color:rgba(250,248,244,.55);padding:.55rem .1rem 0;opacity:0;}
+.led-total span:last-child{font-family:"Playfair Display",serif;font-size:1.05rem;font-weight:600;color:var(--gold2);}
+.play .lr5{animation:rowIn .45s ease forwards 4.55s;}
+@keyframes rowIn{to{opacity:1;transform:translateX(0);}}
+.stamp{position:absolute;right:.7rem;top:.55rem;font-size:.6rem;letter-spacing:.16em;font-weight:700;color:#4BA593;
+  border:1.5px solid #4BA593;padding:.22rem .55rem;transform:rotate(8deg) scale(2.2);opacity:0;}
+.play .stamp{animation:stampIn .45s cubic-bezier(.2,1.4,.4,1) forwards 6.3s;}
+@keyframes stampIn{to{opacity:1;transform:rotate(-7deg) scale(1);}}
+.dash-big{display:flex;flex-direction:column;margin-bottom:.7rem;}
+.dash-big .count{font-family:"Playfair Display",serif;font-size:1.9rem;font-weight:600;color:var(--gold2);line-height:1;}
+.dash-big-lbl{font-size:.55rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(250,248,244,.38);margin-top:.25rem;}
+.dash-bars{display:flex;align-items:flex-end;gap:6px;height:64px;margin-bottom:.8rem;}
+.dash-bars i{flex:1;background:linear-gradient(180deg,var(--gold2),rgba(184,137,42,.25));height:var(--h);transform:scaleY(0);transform-origin:bottom;border-radius:2px 2px 0 0;}
+.play .dash-bars i:nth-child(1){animation:barUp .5s ease forwards 5.8s;}
+.play .dash-bars i:nth-child(2){animation:barUp .5s ease forwards 5.9s;}
+.play .dash-bars i:nth-child(3){animation:barUp .5s ease forwards 6.0s;}
+.play .dash-bars i:nth-child(4){animation:barUp .5s ease forwards 6.1s;}
+.play .dash-bars i:nth-child(5){animation:barUp .5s ease forwards 6.2s;}
+.play .dash-bars i:nth-child(6){animation:barUp .5s ease forwards 6.3s;}
+.play .dash-bars i:nth-child(7){animation:barUp .5s ease forwards 6.4s;}
+@keyframes barUp{to{transform:scaleY(1);}}
+.dash-pills{display:flex;flex-wrap:wrap;gap:.35rem;}
+.dp{font-size:.54rem;letter-spacing:.1em;text-transform:uppercase;padding:.24rem .55rem;border:1px solid rgba(255,255,255,.14);color:rgba(250,248,244,.55);opacity:0;}
+.dp.ok{color:#4BA593;border-color:rgba(26,122,106,.4);}
+.dp.gold{color:var(--gold2);border-color:rgba(184,137,42,.4);}
+.play .dp:nth-child(1){animation:fadeIn .4s ease forwards 6.6s;}
+.play .dp:nth-child(2){animation:fadeIn .4s ease forwards 6.75s;}
+.play .dp:nth-child(3){animation:fadeIn .4s ease forwards 6.9s;}
+/* copy */
+.cine-copy{position:relative;z-index:2;text-align:center;max-width:820px;margin-top:2.6rem;opacity:0;transform:translateY(22px);}
+.play .cine-copy{animation:setIn .9s cubic-bezier(.2,.8,.25,1) forwards 7.2s;}
+.cine-eyebrow{justify-content:center;margin-bottom:1.1rem;color:var(--gold2);}
+.cine-eyebrow::before{display:none;}
+.cine-h1{font-family:"Playfair Display",serif;font-size:clamp(2.2rem,4.4vw,3.9rem);font-weight:500;line-height:1.12;letter-spacing:-.02em;margin-bottom:1rem;}
+.cine-h1 em{font-style:italic;color:var(--gold2);}
+.cine-h1 strong{font-weight:700;}
+.cine-desc{font-size:.95rem;color:rgba(250,248,244,.55);line-height:1.8;max-width:620px;margin:0 auto 1.6rem;}
+.cine-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;align-items:center;}
+.replay-btn{background:transparent;border:1px solid rgba(250,248,244,.25);color:rgba(250,248,244,.6);padding:.9rem 1.4rem;
+  font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:all .25s;}
+.replay-btn:hover{border-color:var(--gold2);color:var(--gold2);}
+.pipe-strip{background:var(--night);padding:4.5rem 5% 5rem;color:var(--ivory);border-top:1px solid rgba(184,137,42,.12);}
+@media (prefers-reduced-motion:reduce){
+  .cine .set,.cine .cine-copy,.cine .led-row,.cine .led-total,.cine .stamp,.cine .dp{opacity:1!important;transform:none!important;animation:none!important;}
+  .cine .dash-bars i{transform:scaleY(1)!important;animation:none!important;}
+  .cine .beams path{opacity:1!important;stroke-dashoffset:0!important;animation:none!important;}
+  .cine .chip,.cine .scanline,.cine .flash{display:none!important;}
+}
+@media(max-width:960px){
+  .cine{padding-top:6.5rem;}
+  .cine-stage{height:auto;display:flex;flex-direction:column;gap:2.2rem;align-items:center;}
+  .set{position:static;transform:none;width:min(300px,100%)!important;}
+  .ledger-set{transform:none;}
+  .play .ledger-set{animation-name:setIn;}
+  .beams{display:none;}
+  .chip{display:none;}
+  .cine-copy{margin-top:2.2rem;}
+}
+
+
+/* ── RISING GROUND HERO ── */
+.ground{min-height:100vh;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(180deg,#080D13 0%,#0C131C 34%,#122031 62%,#1B3040 100%);color:var(--ivory);padding:6rem 5% 10rem;}
+.g-sky{position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 90% 55% at 50% 92%, rgba(184,137,42,.22) 0%, rgba(184,137,42,.06) 38%, transparent 65%);}
+.g-sun{position:absolute;left:50%;bottom:16%;width:290px;height:290px;border-radius:50%;transform:translateX(-50%) translateY(70%);
+  background:radial-gradient(circle, #E8C97A 0%, #D4A84B 34%, rgba(184,137,42,.22) 62%, transparent 72%);
+  filter:blur(2px);opacity:0;animation:sunrise 2.6s cubic-bezier(.2,.7,.3,1) forwards .3s;}
+@keyframes sunrise{to{opacity:.9;transform:translateX(-50%) translateY(38%);}}
+.g-ridge{position:absolute;left:-4%;width:108%;bottom:0;height:42vh;min-height:250px;opacity:0;transform:translateY(70px);}
+.g-ridge path{stroke:rgba(212,168,75,.55);stroke-width:1.4;vector-effect:non-scaling-stroke;}
+.g-ridge.r4{z-index:1;height:52vh;}
+.g-ridge.r4 path{fill:#152435;stroke:rgba(212,168,75,.25);}
+.g-ridge.r3{z-index:2;height:47vh;}
+.g-ridge.r3 path{fill:#111D2B;stroke:rgba(212,168,75,.35);}
+.g-ridge.r2{z-index:3;}
+.g-ridge.r2 path{fill:#0D1622;stroke:rgba(212,168,75,.5);}
+.g-ridge.r1{z-index:4;height:36vh;}
+.g-ridge.r1 path{fill:#080E15;stroke:rgba(232,201,122,.65);}
+.g-ridge.r4{animation:ridgeUp 1.3s cubic-bezier(.2,.8,.25,1) forwards .5s;}
+.g-ridge.r3{animation:ridgeUp 1.3s cubic-bezier(.2,.8,.25,1) forwards .75s;}
+.g-ridge.r2{animation:ridgeUp 1.3s cubic-bezier(.2,.8,.25,1) forwards 1s;}
+.g-ridge.r1{animation:ridgeUp 1.3s cubic-bezier(.2,.8,.25,1) forwards 1.25s;}
+@keyframes ridgeUp{to{opacity:1;transform:translateY(0);}}
+.g-content{position:relative;z-index:6;text-align:center;max-width:900px;}
+.g-eyebrow{font-size:.62rem;letter-spacing:.26em;text-transform:uppercase;color:rgba(232,201,122,.7);margin-bottom:2rem;
+  opacity:0;animation:fadeUp .8s ease forwards .4s;}
+.g-title{font-family:"Playfair Display",serif;font-weight:600;font-size:clamp(5rem,15vw,12.5rem);line-height:.95;letter-spacing:.01em;
+  margin-bottom:1.4rem;display:flex;justify-content:center;}
+.g-title span{display:inline-block;opacity:0;transform:translateY(60px) rotate(2deg);
+  animation:letterRise .9s cubic-bezier(.2,.85,.25,1) forwards;}
+.g-title span:nth-child(1){animation-delay:.55s;color:var(--gold2);}
+.g-title span:nth-child(2){animation-delay:.67s;}
+.g-title span:nth-child(3){animation-delay:.79s;}
+.g-title span:nth-child(4){animation-delay:.91s;}
+.g-title span:nth-child(5){animation-delay:1.03s;}
+@keyframes letterRise{to{opacity:1;transform:translateY(0) rotate(0);}}
+.g-def{font-family:"Cormorant Garamond",serif;font-size:clamp(1rem,1.6vw,1.3rem);color:rgba(250,248,244,.62);
+  margin-bottom:1.6rem;opacity:0;animation:fadeUp .8s ease forwards 1.35s;}
+.g-def em{color:var(--gold2);font-style:italic;}
+.g-def i{font-style:italic;color:rgba(250,248,244,.4);}
+.g-tag{font-family:"Playfair Display",serif;font-size:clamp(1.25rem,2.4vw,1.9rem);font-weight:500;color:var(--ivory);
+  margin-bottom:.9rem;opacity:0;animation:fadeUp .8s ease forwards 1.55s;}
+.g-tag b{font-weight:700;color:var(--gold2);}
+.g-rotator{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(250,248,244,.45);
+  margin-bottom:2.4rem;opacity:0;animation:fadeUp .8s ease forwards 1.7s;}
+.g-rot{color:var(--gold2);display:inline-block;min-width:11ch;text-align:left;transition:opacity .35s,transform .35s;}
+.g-rot.swap{opacity:0;transform:translateY(8px);}
+.g-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;opacity:0;animation:fadeUp .8s ease forwards 1.85s;}
+.g-scroll{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);z-index:6;display:flex;flex-direction:column;
+  align-items:center;gap:.5rem;font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(250,248,244,.35);
+  opacity:0;animation:fadeUp .8s ease forwards 2.3s;}
+.g-scroll span{width:1px;height:34px;background:linear-gradient(180deg,var(--gold2),transparent);display:block;
+  animation:scrollPulse 2s ease-in-out infinite;}
+@keyframes scrollPulse{0%,100%{opacity:.3;transform:scaleY(.6);transform-origin:top;}50%{opacity:1;transform:scaleY(1);}}
+/* film as section */
+.cine.as-sec{min-height:auto;padding:6.5rem 5% 5.5rem;justify-content:flex-start;
+  background:linear-gradient(180deg,var(--night2) 0%,var(--night) 100%);}
+.cine.as-sec .cine-copy{margin-top:2.2rem;}
+.cine.as-sec .cine-copy{opacity:1;transform:none;animation:none;}
+@media (prefers-reduced-motion:reduce){
+  .ground .g-sun{opacity:.9;transform:translateX(-50%) translateY(38%);animation:none;}
+  .ground .g-ridge{opacity:1;transform:none;animation:none;}
+  .ground .g-title span,.ground .g-eyebrow,.ground .g-def,.ground .g-tag,.ground .g-rotator,.ground .g-btns,.ground .g-scroll{opacity:1;transform:none;animation:none;}
+}
+@media(max-width:960px){
+  .ground{padding-bottom:12rem;}
+  .g-rot{min-width:0;display:inline;}
+}
+
+</style>
+</head>
+<body>
+<nav id="site-nav">
+  <div class="nav-logo">
+    <svg class="nav-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+      <rect x=".5" y=".5" width="35" height="35" stroke="#B8892A" stroke-width=".6" opacity=".4"/>
+      <path d="M18 6 L30 28 H6 Z" stroke="#B8892A" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
+      <line x1="10" y1="22" x2="26" y2="22" stroke="#B8892A" stroke-width="1"/>
+      <circle cx="18" cy="6" r="2" fill="#1A7A6A"/>
+    </svg>
+    <div>
+      <div class="nav-name"><span>É</span>irim</div>
+      <div class="nav-sub">Advisory Group</div>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#divisions">Services</a></li>
+    <li><a href="#showcase">Automation</a></li>
+    <li><a href="#app">App</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#firm">The Firm</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta" onclick="trackCTA('Nav')">Free Consultation</a>
+</nav>
+
+<!-- HERO: RISING GROUND -->
+<header class="ground" id="home">
+  <div class="g-sky"></div>
+  <div class="g-sun"></div>
+  <svg class="g-ridge r4" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 200 C 180 150, 300 170, 460 130 C 620 90, 760 120, 940 95 C 1120 70, 1280 110, 1440 85 L1440 320 L0 320 Z"/>
+  </svg>
+  <svg class="g-ridge r3" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 230 C 200 190, 340 210, 520 175 C 700 140, 860 170, 1040 150 C 1220 130, 1340 160, 1440 145 L1440 320 L0 320 Z"/>
+  </svg>
+  <svg class="g-ridge r2" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 265 C 220 235, 380 255, 560 225 C 740 195, 900 225, 1080 205 C 1260 185, 1360 210, 1440 200 L1440 320 L0 320 Z"/>
+  </svg>
+  <svg class="g-ridge r1" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 295 C 240 275, 420 290, 600 268 C 780 246, 960 270, 1140 255 C 1300 242, 1390 255, 1440 250 L1440 320 L0 320 Z"/>
+  </svg>
+
+  <div class="g-content">
+    <div class="g-eyebrow">Dublin, Ireland · Est. by two directors, built for Irish business</div>
+    <h1 class="g-title" aria-label="Éirim">
+      <span>É</span><span>i</span><span>r</span><span>i</span><span>m</span>
+    </h1>
+    <div class="g-def"><em>éir·im</em> — Irish <i>(n.)</i> — intelligence; aptitude; the reach of the mind. <i>From the same root as éirí — to rise.</i></div>
+    <div class="g-tag">The financial firm that <b>builds</b>.</div>
+    <div class="g-rotator">Bookkeeping · Payroll · Tax · Accounts · <span class="g-rot" id="grot">Automation &amp; AI</span></div>
+    <div class="g-btns">
+      <a href="#contact" class="btn-gold" onclick="trackCTA('Hero Primary')">Book free consultation</a>
+      <a href="#divisions" class="btn-ghost">Explore the firm</a>
+    </div>
+  </div>
+  <div class="g-scroll"><span></span>Scroll</div>
+</header>
+
+<!-- PIPELINE STRIP -->
+<section class="pipe-strip">
+  <div class="pipeline" aria-label="How Éirim automates your finance function">
+    <div class="pipe-track">
+      <div class="pipe-line"></div>
+      <div class="pipe-node">
+        <div class="pipe-dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
+        <div class="pipe-name">You snap a receipt</div>
+        <div class="pipe-desc">One photo on your phone. That's your entire job done.</div>
+        <div class="pipe-tag" style="opacity:1;animation:none;">Your part · 4 seconds</div>
+      </div>
+      <div class="pipe-node">
+        <div class="pipe-dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg></div>
+        <div class="pipe-name">AI reads it</div>
+        <div class="pipe-desc">Supplier, amount, VAT rate — extracted and categorised automatically.</div>
+        <div class="pipe-tag">Extracted ✓</div>
+      </div>
+      <div class="pipe-node">
+        <div class="pipe-dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+        <div class="pipe-name">Books updated</div>
+        <div class="pipe-desc">Reconciled into your ledger, reviewed by a qualified bookkeeper.</div>
+        <div class="pipe-tag">Reconciled ✓</div>
+      </div>
+      <div class="pipe-node">
+        <div class="pipe-dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+        <div class="pipe-name">VAT ready</div>
+        <div class="pipe-desc">Returns prepared and filed on time. Every deadline, every time.</div>
+        <div class="pipe-tag">Filed on time ✓</div>
+      </div>
+      <div class="pipe-node">
+        <div class="pipe-dot"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div>
+        <div class="pipe-name">You see everything</div>
+        <div class="pipe-desc">Live dashboard: cash flow, liabilities, what's due and when.</div>
+        <div class="pipe-tag">Insight, live ✓</div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="hero-proof">
+    <div class="hp-item"><div class="hp-num">€5.2M+</div><div class="hp-lbl">Client turnover managed</div></div>
+    <div class="hp-item"><div class="hp-num">100%</div><div class="hp-lbl">Fixed-fee — no hourly billing</div></div>
+    <div class="hp-item"><div class="hp-num">Zero</div><div class="hp-lbl">Revenue penalties to date</div></div>
+    <div class="hp-item"><div class="hp-num">2</div><div class="hp-lbl">Directors on every account</div></div>
+  </div>
+</section>
+
+<!-- DIVISIONS: TABBED -->
+<section id="divisions" class="divisions">
+  <div class="div-head">
+    <div>
+      <div class="label" style="margin-bottom:1rem;">What we do</div>
+      <h2>One firm.<br><em>Every financial need.</em></h2>
+    </div>
+    <p class="section-intro">Three specialist divisions — established companies, startups, and the automation studio that serves them both. Pick the one that sounds like you.</p>
+  </div>
+
+  <div class="tabbar" role="tablist" aria-label="Éirim divisions">
+    <button class="tabbtn active" data-accent="gold" data-tab="advisory" role="tab" aria-selected="true">
+      <span class="t-kicker">Division 01</span>
+      <span class="t-name">Éirim Advisory</span>
+      <span class="t-sub">Established companies · €300k–€5M</span>
+    </button>
+    <button class="tabbtn" data-accent="forest" data-tab="launchpad" role="tab" aria-selected="false">
+      <span class="t-kicker">Division 02</span>
+      <span class="t-name">Éirim Launchpad</span>
+      <span class="t-sub">Startups · formation to Year 1</span>
+    </button>
+    <button class="tabbtn" data-accent="ember" data-tab="automate" role="tab" aria-selected="false">
+      <span class="t-kicker">Division 03</span>
+      <span class="t-name">Éirim Automate</span>
+      <span class="t-sub">AI, dashboards &amp; growth engineering</span>
+    </button>
+  </div>
+
+  <div class="tabpanel active" id="tab-advisory" role="tabpanel">
+    <div class="svc-grid">
+      <div class="svc"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 8h10M7 12h6"/></svg></div><h3>Bookkeeping</h3><p>Cloud bookkeeping on Xero, QuickBooks or Sage — bank rec, AP/AR, month-end close. Always audit-ready.</p><div class="svc-tags"><span class="tg">Xero</span><span class="tg">QuickBooks</span><span class="tg">Sage</span></div></div>
+      <div class="svc"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Payroll &amp; Auto-Enrolment</h3><p>Full PAYE, USC, PRSI via BrightPay. Revenue submissions, payslips, pension auto-enrolment readiness.</p><div class="svc-tags"><span class="tg">BrightPay</span><span class="tg">PAYE</span><span class="tg">Pensions</span></div></div>
+      <div class="svc"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div><h3>Annual Accounts &amp; Tax</h3><p>Statutory accounts, CT1, Form 11, VAT3, CRO B1, RBO compliance. Every deadline met — no exceptions.</p><div class="svc-tags"><span class="tg">CT1</span><span class="tg">VAT3</span><span class="tg">CRO</span></div></div>
+      <div class="svc"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><h3>Management Accounts</h3><p>Monthly P&amp;L, balance sheet, cash flow and KPIs. Financial intelligence your team actually uses.</p><div class="svc-tags"><span class="tg">P&amp;L</span><span class="tg">Cash Flow</span><span class="tg">KPIs</span></div></div>
+      <div class="svc"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Audit Preparation</h3><p>Working papers, file prep, auditor liaison. Audit-ready before the clock starts — smaller audit bill.</p><div class="svc-tags"><span class="tg">Working Papers</span><span class="tg">Liaison</span></div></div>
+      <div class="svc"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="7" r="4"/><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/></svg></div><h3>Recruitment Advisory</h3><p>Role scoping, structured screening, interview frameworks, compliant onboarding — senior corporate hiring experience applied to your business.</p><div class="svc-tags"><span class="tg">Screening</span><span class="tg">Onboarding</span></div></div>
+    </div>
+  </div>
+
+  <div class="tabpanel" id="tab-launchpad" role="tabpanel">
+    <div class="svc-grid" style="grid-template-columns:repeat(2,1fr);">
+      <div class="svc forest"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h3>Company Formation</h3><p>Full CRO registration in 5–10 working days. Mem &amp; Arts, company seal, minute book, all statutory filings — ready to trade.</p><div class="svc-tags"><span class="tg">CRO</span><span class="tg">RBO</span><span class="tg">Company Seal</span></div></div>
+      <div class="svc forest"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3>Tax Registration &amp; Setup</h3><p>CT, VAT and PAYE registration from day one. Software configured, chart of accounts built before your first invoice.</p><div class="svc-tags"><span class="tg">Revenue ROS</span><span class="tg">VAT</span><span class="tg">PAYE</span></div></div>
+      <div class="svc forest"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Year 1 Compliance</h3><p>Monthly bookkeeping, payroll, VAT, annual accounts, CT1 and B1 — everything year one legally needs, one fixed fee.</p><div class="svc-tags"><span class="tg">Bookkeeping</span><span class="tg">CT1</span><span class="tg">B1</span></div></div>
+      <div class="svc forest"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div><h3>Startup Advisory &amp; Funding</h3><p>Cash flow forecasting, R&amp;D tax credits, Enterprise Ireland and LEO grant support. Built for investment from day one.</p><div class="svc-tags"><span class="tg">R&amp;D Credits</span><span class="tg">Grants</span></div></div>
+    </div>
+  </div>
+
+  <div class="tabpanel" id="tab-automate" role="tabpanel">
+    <div class="svc-grid">
+      <div class="svc ember"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg></div><h3>Power BI Dashboards</h3><p>Live financial visibility built in-house — revenue vs target, liabilities, 13-week cash flow. CFO insight without the salary.</p><div class="svc-tags"><span class="tg">Power BI</span><span class="tg">Live Data</span></div></div>
+      <div class="svc ember"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg></div><h3>Workflow Automation</h3><p>Invoice routing, approvals, payment reminders, filing — built on Power Automate. Admin that runs while you sleep.</p><div class="svc-tags"><span class="tg">Power Automate</span><span class="tg">M365</span></div></div>
+      <div class="svc ember"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></div><h3>AI Document Capture</h3><p>Snap a receipt and it lands in your books — read, categorised, matched. Built and run by us, not bolted on.</p><div class="svc-tags"><span class="tg">OCR</span><span class="tg">Auto-Coding</span></div></div>
+      <div class="svc ember"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><h3>GTM &amp; Growth Engineering</h3><p>Lead pipelines, CRM automation, enrichment, follow-up sequences, client-health alerts — engineering applied to how you win and keep customers.</p><div class="svc-tags"><span class="tg">Pipelines</span><span class="tg">CRM</span><span class="tg">Retention</span></div></div>
+      <div class="svc ember"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/></svg></div><h3>AI Assistants for Finance</h3><p>Practical AI where it earns its keep: drafting, summarising, triaging queries — always with a human in the loop.</p><div class="svc-tags"><span class="tg">AI Agents</span><span class="tg">Human-in-Loop</span></div></div>
+      <div class="svc ember"><div class="svc-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div><h3>Custom Finance Tooling</h3><p>Bespoke trackers and calculators — holiday accrual, driver hours, project costing. If a spreadsheet eats your week, we engineer it away.</p><div class="svc-tags"><span class="tg">Custom Tools</span><span class="tg">Excel</span></div></div>
+    </div>
+  </div>
+</section>
+<!-- SHOWCASE: dashboard -->
+<section id="showcase" class="showcase">
+  <div class="label" style="color:var(--gold2);">Financial intelligence</div>
+  <h2 style="margin-top:1rem;">Your finances.<br><em>Visualised</em> in real time.</h2>
+  <div class="show-grid">
+    <div>
+      <div class="show-feat"><div class="show-ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><div><h4>Live revenue tracking</h4><p>Real-time P&amp;L against targets, updated daily from your accounting software.</p></div></div>
+      <div class="show-feat"><div class="show-ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><div><h4>Liability forecasting</h4><p>VAT and payroll due — known weeks before the deadline, never a surprise.</p></div></div>
+      <div class="show-feat"><div class="show-ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div><div><h4>13-week rolling cash flow</h4><p>The single most important tool for running a healthy Irish SME.</p></div></div>
+      <div class="show-feat"><div class="show-ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><div><h4>Approval workflows</h4><p>Purchase orders, expenses and invoice routing — automated, with your rules.</p></div></div>
+    </div>
+    <div>
+      <div class="chart-panel reveal">
+        <div class="cp-header">
+          <div><div class="cp-k">Revenue vs Expenses — 12 months</div><div class="cp-val">€1.24M</div><div class="cp-sub">+12.4% vs prior year</div></div>
+          <div class="cp-legend"><span class="gl">Revenue</span><span class="fl">Expenses</span></div>
+        </div>
+        <svg class="main-chart-svg" viewBox="0 0 320 140" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="rg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B8892A" stop-opacity=".22"/><stop offset="100%" stop-color="#B8892A" stop-opacity="0"/></linearGradient>
+          </defs>
+          <line x1="0" y1="35" x2="320" y2="35" stroke="rgba(255,255,255,.05)"/>
+          <line x1="0" y1="70" x2="320" y2="70" stroke="rgba(255,255,255,.05)"/>
+          <line x1="0" y1="105" x2="320" y2="105" stroke="rgba(255,255,255,.05)"/>
+          <path d="M0 118 C25 108,50 98,80 84 C110 70,130 66,160 50 C190 36,210 34,240 22 C265 13,290 10,320 5" stroke="#D4A84B" stroke-width="2" fill="none" stroke-dasharray="700" stroke-dashoffset="700" style="animation:drawPath 2s ease forwards .4s"/>
+          <path d="M0 118 C25 108,50 98,80 84 C110 70,130 66,160 50 C190 36,210 34,240 22 C265 13,290 10,320 5 L320 140 L0 140Z" fill="url(#rg)" style="opacity:0;animation:fadeIn .5s ease forwards 2.2s"/>
+          <path d="M0 127 C25 122,50 114,80 103 C110 92,130 90,160 79 C190 68,210 64,240 56 C265 50,290 47,320 41" stroke="#1A7A6A" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+        </svg>
+        <div class="kpi-row">
+          <div class="kpi-cell"><div class="kpi-v">€89k</div><div class="kpi-l">Gross Profit</div><div class="kpi-d">+8.2% MoM</div></div>
+          <div class="kpi-cell"><div class="kpi-v">68%</div><div class="kpi-l">GP Margin</div><div class="kpi-d">Above target</div></div>
+          <div class="kpi-cell"><div class="kpi-v">22</div><div class="kpi-l">Days DSO</div><div class="kpi-d">−4 days</div></div>
+        </div>
+        <div class="sc"><span class="sc-lbl">Corporation Tax Liability</span><span class="sc-val gold">€42,800</span></div>
+        <div class="sc"><span class="sc-lbl">VAT Due (Q4)</span><span class="sc-val gold">€18,340</span></div>
+        <div class="sc"><span class="sc-lbl">Payroll — Next Run</span><span class="sc-val up">Scheduled ✓</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APP: THE FILM -->
+<section id="app" class="cine as-sec" >
+  <div class="cine-grid"></div>
+  <div style="position:relative;z-index:2;text-align:center;margin-bottom:2.6rem;">
+    <div class="pilot-badge">In private pilot · Sneak peek</div>
+    <h2 style="color:var(--ivory);">Meet the Éirim <em style="color:var(--gold2);">client app.</em></h2>
+    <p class="section-intro" style="color:rgba(250,248,244,.5);margin:1rem auto 0;">Watch it do a month-end in seconds — snap, extract, reconcile, file, see. Then press replay.</p>
+  </div>
+
+  
+  
+
+  <div class="cine-stage" id="stage" aria-label="Animated demonstration: a receipt is photographed, read by AI, posted to the ledger, and appears on a live dashboard">
+    <!-- beams -->
+    <svg class="beams" viewBox="0 0 1040 420" preserveAspectRatio="none" aria-hidden="true">
+      <path id="beam1" d="M225 210 C 300 210, 320 210, 385 210" stroke="url(#bg1)" stroke-width="2" fill="none"/>
+      <path id="beam2" d="M655 210 C 720 210, 740 210, 805 210" stroke="url(#bg1)" stroke-width="2" fill="none"/>
+      <defs>
+        <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#B8892A" stop-opacity="0"/>
+          <stop offset=".5" stop-color="#E8C97A"/>
+          <stop offset="1" stop-color="#B8892A" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+    </svg>
+
+    <!-- SET 1: PHONE -->
+    <div class="set phone-set" data-depth="14">
+      <div class="cine-phone">
+        <div class="cine-screen">
+          <div class="cam-top"><span class="cam-dot"></span><span class="cam-lbl">Éirim · Scan</span></div>
+          <div class="viewfinder">
+            <div class="vf-corner tl"></div><div class="vf-corner tr"></div>
+            <div class="vf-corner bl"></div><div class="vf-corner br"></div>
+            <div class="mini-receipt">
+              <div class="mr-line w70"></div><div class="mr-line w50"></div>
+              <div class="mr-line w80"></div><div class="mr-line w40"></div>
+              <div class="mr-line w60 gold"></div>
+            </div>
+            <div class="scanline"></div>
+          </div>
+          <div class="shutter-btn"></div>
+          <div class="flash"></div>
+        </div>
+      </div>
+      <div class="set-lbl">You snap it</div>
+      <!-- data chips fly out -->
+      <div class="chip chip1">Forecourt Fuel Ltd</div>
+      <div class="chip chip2">€61.40</div>
+      <div class="chip chip3">VAT 23% ✓</div>
+    </div>
+
+    <!-- SET 2: LEDGER -->
+    <div class="set ledger-set" data-depth="8">
+      <div class="cine-card">
+        <div class="cc-head"><span class="cc-title">Ledger</span><span class="cc-live">AI + bookkeeper</span></div>
+        <div class="led-row lr1"><span>Forecourt Fuel Ltd</span><span>€61.40</span></div>
+        <div class="led-row lr2"><span>Supplier inv #1042</span><span>€312.50</span></div>
+        <div class="led-row lr3"><span>Software subscription</span><span>€49.00</span></div>
+        <div class="led-row lr4"><span>Courier · same day</span><span>€18.20</span></div>
+        <div class="led-total lr5"><span>Month to date</span><span class="count" data-to="4821" data-prefix="€">€0</span></div>
+        <div class="stamp">FILED ✓</div>
+      </div>
+      <div class="set-lbl">Books update themselves</div>
+    </div>
+
+    <!-- SET 3: DASHBOARD -->
+    <div class="set dash-set" data-depth="14">
+      <div class="cine-card">
+        <div class="cc-head"><span class="cc-title">Your dashboard</span><span class="cc-live live">● LIVE</span></div>
+        <div class="dash-big"><span class="count" data-to="124" data-prefix="€" data-suffix="k">€0</span><span class="dash-big-lbl">Revenue · MTD</span></div>
+        <div class="dash-bars">
+          <i style="--h:38%"></i><i style="--h:52%"></i><i style="--h:46%"></i><i style="--h:64%"></i><i style="--h:58%"></i><i style="--h:76%"></i><i style="--h:88%"></i>
+        </div>
+        <div class="dash-pills">
+          <span class="dp ok">VAT ready ✓</span>
+          <span class="dp ok">Payroll scheduled ✓</span>
+          <span class="dp gold">CT due in 41 days</span>
+        </div>
+      </div>
+      <div class="set-lbl">You see everything, live</div>
+    </div>
+  </div>
+
+  
+  <div class="cine-copy">
+    <div class="cine-btns">
+      <button class="replay-btn" id="replay" aria-label="Replay animation">↺ Replay the film</button>
+      <a href="#contact" class="btn-ghost" onclick="trackCTA('App CTA')">Ask about pilot access</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section class="proof" id="clients">
+  <div class="label" style="margin-bottom:1rem;">Trusted by</div>
+  <h2>Companies that trust <em>Éirim</em><br>with their numbers.</h2>
+  <div class="proof-grid">
+    <div class="testimonial reveal">
+      <p class="test-quote">"Switching to Éirim was one of the best decisions we made for the business. Fixed fees, fast responses, and they actually understand how our industry works."</p>
+      <div class="test-author"><div class="test-avatar">M</div><div><div class="test-name">Maholl Recruitment</div><div class="test-role">Payroll &amp; Bookkeeping Client</div></div></div>
+    </div>
+    <div class="testimonial reveal">
+      <p class="test-quote">"From company formation to year-end accounts — Éirim handled everything. As a startup founder, having one trusted firm for everything is invaluable."</p>
+      <div class="test-author"><div class="test-avatar">D</div><div><div class="test-name">Drinks Botanicals Ireland</div><div class="test-role">Accounts &amp; Tax Client</div></div></div>
+    </div>
+  </div>
+  <div class="client-strip">
+    <div class="client-chip reveal"><span class="cc-sector">Recruitment</span><span class="cc-name">Maholl Recruitment</span><span class="cc-svc">Payroll &amp; Bookkeeping</span></div>
+    <div class="client-chip reveal"><span class="cc-sector">Food &amp; Beverage</span><span class="cc-name">Drinks Botanicals Ireland</span><span class="cc-svc">Accounts &amp; Tax</span></div>
+    <div class="client-chip reveal"><span class="cc-sector">Automotive</span><span class="cc-name">Evolveauto</span><span class="cc-svc">Bookkeeping &amp; Payroll</span></div>
+    <div class="client-chip reveal"><span class="cc-sector">Music &amp; Education</span><span class="cc-name">Newpark Academy of Music</span><span class="cc-svc">Full Advisory Package</span></div>
+  </div>
+</section>
+<!-- PACKAGES: TABBED -->
+<section id="packages" class="packages-section">
+  <div class="div-head">
+    <div>
+      <div class="label" style="margin-bottom:1rem;">Our packages</div>
+      <h2>Tailored to your<br><em>exact situation.</em></h2>
+    </div>
+    <p class="section-intro">No one-size-fits-all pricing. Every engagement is scoped to your company and confirmed in writing before we begin — request our brochure for a proposal within one working day.</p>
+  </div>
+  <div class="pkg-note"><div>All packages are <strong>fixed monthly fees</strong> — no surprise invoices, no hourly billing, no penalties for asking questions.</div></div>
+
+  <div class="tabbar" role="tablist" aria-label="Package groups">
+    <button class="tabbtn active" data-accent="gold" data-tab="pk-adv" role="tab" aria-selected="true"><span class="t-kicker">Division 01</span><span class="t-name">Advisory</span><span class="t-sub">Established companies</span></button>
+    <button class="tabbtn" data-accent="forest" data-tab="pk-lp" role="tab" aria-selected="false"><span class="t-kicker">Division 02</span><span class="t-name">Launchpad</span><span class="t-sub">Startups</span></button>
+    <button class="tabbtn" data-accent="ember" data-tab="pk-auto" role="tab" aria-selected="false"><span class="t-kicker">Division 03</span><span class="t-name">Automate</span><span class="t-sub">Add-ons &amp; standalone</span></button>
+  </div>
+
+  <div class="tabpanel active" id="tab-pk-adv" role="tabpanel">
+    <div class="pkg-grid">
+      <div class="pkg"><div class="pkg-tier">Foundation</div><div class="pkg-name">Growing Company</div><div class="pkg-who">Smaller established companies ready to professionalise their finance function.</div>
+        <ul class="pkg-feats"><li>Monthly bookkeeping (to 300 transactions)</li><li>Payroll up to 10 employees</li><li>Bi-monthly VAT returns</li><li>Annual accounts &amp; CT1</li><li>CRO B1 · Form 11 (1 director)</li><li>Quarterly management report</li></ul>
+        <a href="#contact" class="pkg-cta" onclick="trackCTA('Pkg Foundation')">Request Pricing</a></div>
+      <div class="pkg featured"><div class="pkg-badge">Most Popular</div><div class="pkg-tier">Core</div><div class="pkg-name">Mid-Market SME</div><div class="pkg-who">For established Irish companies with a team and real financial complexity.</div>
+        <ul class="pkg-feats"><li>Monthly bookkeeping (unlimited)</li><li>Payroll up to 35 employees</li><li>VAT returns &amp; planning</li><li>Monthly management accounts</li><li>Annual accounts, CT1, CRO &amp; RBO</li><li>Directors' tax (2 directors)</li><li>Recruitment advisory</li><li>Client app access at launch</li><li>Same-day priority response</li></ul>
+        <a href="#contact" class="pkg-cta" onclick="trackCTA('Pkg Core')">Request Pricing</a></div>
+      <div class="pkg"><div class="pkg-tier">Advanced</div><div class="pkg-name">Scale &amp; Automation</div><div class="pkg-who">For companies scaling fast — strategic reporting, audit prep and automation built in.</div>
+        <ul class="pkg-feats"><li>Everything in Core</li><li>Payroll 35–100 employees</li><li>Monthly tax planning &amp; advisory</li><li>Audit preparation &amp; working papers</li><li>Custom Power BI dashboard</li><li>2× automation workflow builds</li><li>13-week cash flow forecast</li><li>Quarterly strategic review</li></ul>
+        <a href="#contact" class="pkg-cta" onclick="trackCTA('Pkg Advanced')">Request Pricing</a></div>
+    </div>
+  </div>
+
+  <div class="tabpanel" id="tab-pk-lp" role="tabpanel">
+    <div class="pkg-grid">
+      <div class="pkg"><div class="pkg-tier forest">One-Off</div><div class="pkg-name">Company Formation</div><div class="pkg-who">Everything you need to legally exist — in 5–10 working days.</div>
+        <ul class="pkg-feats forest"><li>CRO limited company registration</li><li>Memorandum &amp; Articles</li><li>Company seal delivered</li><li>CT, VAT and PAYE registration</li><li>RBO registration</li><li>Bank account recommendation</li></ul>
+        <a href="#contact" class="pkg-cta" onclick="trackCTA('Pkg Formation')">Request Pricing</a></div>
+      <div class="pkg featured" style="border-top-color:var(--forest);"><div class="pkg-badge" style="background:var(--forest);color:#fff;">Founders' pick</div><div class="pkg-tier forest">Monthly</div><div class="pkg-name">Launchpad Essentials</div><div class="pkg-who">First-year compliance on one transparent monthly fee.</div>
+        <ul class="pkg-feats forest"><li>Monthly bookkeeping (to 150 transactions)</li><li>Payroll up to 5 employees</li><li>Bi-monthly VAT returns</li><li>Annual accounts, CT1 &amp; B1</li><li>Xero or QuickBooks setup &amp; training</li><li>Founder onboarding call</li></ul>
+        <a href="#contact" class="pkg-cta" onclick="trackCTA('Pkg Essentials')">Request Pricing</a></div>
+      <div class="pkg"><div class="pkg-tier forest">Monthly</div><div class="pkg-name">Launchpad Growth</div><div class="pkg-who">For startups scaling past €200k — reporting, R&amp;D credits and funding support.</div>
+        <ul class="pkg-feats forest"><li>Monthly bookkeeping (to 350 transactions)</li><li>Payroll up to 15 employees</li><li>VAT &amp; quarterly management pack</li><li>Annual accounts, CT1 &amp; B1 · Form 11</li><li>R&amp;D tax credit assessment</li><li>Grant &amp; funding application support</li></ul>
+        <a href="#contact" class="pkg-cta" onclick="trackCTA('Pkg Growth')">Request Pricing</a></div>
+    </div>
+  </div>
+
+  <div class="tabpanel" id="tab-pk-auto" role="tabpanel">
+    <div class="pkg-grid">
+      <div class="pkg"><div class="pkg-tier ember">Project</div><div class="pkg-name">Dashboard Build</div><div class="pkg-who">A custom Power BI dashboard — designed, built and connected to your live data.</div>
+        <ul class="pkg-feats ember"><li>Discovery &amp; KPI workshop</li><li>Custom Power BI report design</li><li>Live data connections</li><li>Team training &amp; handover</li><li>30-day refinement period</li></ul>
+        <a href="#contact" class="pkg-cta" onclick="trackCTA('Pkg Dashboard')">Request Pricing</a></div>
+      <div class="pkg featured" style="border-top-color:var(--ember);"><div class="pkg-badge" style="background:var(--ember);color:#fff;">Fastest ROI</div><div class="pkg-tier ember">Sprint</div><div class="pkg-name">Automation Sprint</div><div class="pkg-who">Two weeks. One painful manual process. Gone.</div>
+        <ul class="pkg-feats ember"><li>Process mapping session</li><li>Workflow built &amp; tested</li><li>AI extraction where it helps</li><li>Human-in-the-loop safeguards</li><li>Documentation &amp; support</li></ul>
+        <a href="#contact" class="pkg-cta" onclick="trackCTA('Pkg Sprint')">Request Pricing</a></div>
+      <div class="pkg"><div class="pkg-tier ember">Monthly</div><div class="pkg-name">Growth Engine</div><div class="pkg-who">Ongoing GTM engineering — pipeline, follow-up and retention systems that keep revenue moving.</div>
+        <ul class="pkg-feats ember"><li>Lead pipeline &amp; enrichment automation</li><li>CRM workflow builds</li><li>Client-health &amp; churn alerts</li><li>Monthly pipeline reporting</li><li>Continuous iteration</li></ul>
+        <a href="#contact" class="pkg-cta" onclick="trackCTA('Pkg GrowthEngine')">Request Pricing</a></div>
+    </div>
+  </div>
+
+  <div class="pkg-final reveal">
+    <h3>Not sure which package <em>fits?</em></h3>
+    <p>Your first consultation is always free. We scope the right engagement and send a clear written proposal — no jargon, no obligation, no hard sell.</p>
+    <a href="#contact" class="btn-gold" onclick="trackCTA('Pkg CTA')">Book Free Consultation</a>
+  </div>
+</section>
+
+<!-- THE FIRM -->
+<section id="firm" class="firm">
+  <div class="label" style="color:var(--gold2);margin-bottom:1rem;">The firm</div>
+  <h2>Family founded.<br><em>Professionally built.</em></h2>
+  <div class="firm-grid">
+    <div class="firm-body reveal">
+      <p>Éirim was founded on one conviction: Irish companies deserve the same quality of financial partnership larger companies take for granted — at a price that makes sense for a growing business.</p>
+      <div class="brand-meaning"><span class="ard-word">Éirim</span><span class="ard-def">Irish (n.) — Intelligence; aptitude; the reach of the mind. From the same root as éirí — to rise.</span></div>
+      <p>We combine <strong>qualified financial expertise</strong> with <strong>genuine engineering capability</strong> — automation, AI, dashboards, and our own client app, all built in-house. Rare in a Dublin market where most practices still run on manual, traditional models.</p>
+      <div class="pillar-mini"><div class="pm-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><h4>Fixed fees. No clock watching.</h4><p>Never penalised for asking questions. Fees fixed and reviewed annually, in writing.</p></div></div>
+      <div class="pillar-mini"><div class="pm-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><div><h4>Real engineering, in-house.</h4><p>We don't resell someone else's software — we build dashboards, automations and our own app.</p></div></div>
+      <div class="pillar-mini"><div class="pm-ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="7" r="4"/><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/></svg></div><div><h4>Directors on every account.</h4><p>When you call, you speak to Miriam or Michael — never a junior, never a queue.</p></div></div>
+      <div class="cert-strip">
+        <div class="cert"><b>QQI</b> · Payroll &amp; Bookkeeping</div>
+        <div class="cert"><b>Microsoft</b> · Power Platform</div>
+        <div class="cert"><b>Xero</b> · Cloud Accounting</div>
+        <div class="cert"><b>QuickBooks</b> · Cloud Accounting</div>
+        <div class="cert"><b>Sage</b> · Accounts &amp; Payroll</div>
+        <div class="cert"><b>BrightPay</b> · Irish Payroll</div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="director-card">
+        <div class="director-header"><div class="director-av">M</div><div><div class="director-name">Miriam</div><div class="director-role">Director, Finance</div></div></div>
+        <div class="director-body">Leads all financial services — bookkeeping, payroll, accounts, tax and management reporting, with extensive Revenue and CRO compliance experience. Heads Éirim Launchpad, structuring new companies correctly from day one.</div>
+      </div>
+      <div class="director-card">
+        <div class="director-header"><div class="director-av forest">M</div><div><div class="director-name">Michael</div><div class="director-role forest">Director, Technology</div></div></div>
+        <div class="director-body">Leads Éirim Automate — dashboards, workflow automation, AI, and the Éirim client app, all built in-house. Senior operations background with high-profile corporate clients; brings hard-won recruitment and team-building expertise to Éirim clients.</div>
+      </div>
+      <div style="padding:1.4rem;background:rgba(184,137,42,0.06);border:1px solid rgba(184,137,42,0.15);">
+        <p style="font-family:'Cormorant Garamond',serif;font-size:1.02rem;font-style:italic;font-weight:300;color:rgba(250,248,244,0.7);line-height:1.65;margin-bottom:.6rem;">"We kept seeing good Irish businesses underserved by firms that were too busy, too expensive, or too impersonal. So we built the firm we'd want on our side."</p>
+        <div style="font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);">— Miriam &amp; Michael</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-section">
+  <div class="label" style="margin-bottom:1rem;">Get in touch</div>
+  <h2>First consultation<br>is <em>always free.</em></h2>
+  <div class="contact-grid">
+    <div class="reveal">
+      <p style="font-size:.9rem;color:var(--muted);line-height:1.85;margin-bottom:1.6rem;">Tell us about your business. We'll come back within one working day with a clear, fixed-fee proposal — no jargon, no obligation, no hard sell.</p>
+      <div class="contact-detail"><svg class="cd-ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><div><strong>Dublin, Ireland</strong><br><span>Serving clients nationwide and remotely</span></div></div>
+      <div class="contact-detail"><svg class="cd-ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><div><strong>info@eirim.ie</strong></div></div>
+      <div class="contact-detail"><svg class="cd-ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.77 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.16 6.16l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><div><strong>+353 (01) --- ----</strong></div></div>
+    </div>
+    <form class="contact-form reveal" onsubmit="trackForm();return false;">
+      <div class="form-row">
+        <div class="form-group"><label for="f-first">First Name</label><input id="f-first" type="text" placeholder="Aoife"></div>
+        <div class="form-group"><label for="f-last">Last Name</label><input id="f-last" type="text" placeholder="Murphy"></div>
+      </div>
+      <div class="form-group"><label for="f-email">Business Email</label><input id="f-email" type="email" placeholder="aoife@yourbusiness.ie"></div>
+      <div class="form-row">
+        <div class="form-group"><label for="f-who">I Am A</label><select id="f-who"><option>Established company (300k+ turnover)</option><option>New startup — need formation</option><option>Startup — already trading</option><option>Looking to switch accountant</option></select></div>
+        <div class="form-group"><label for="f-need">What Do You Need?</label><select id="f-need"><option>Full advisory package</option><option>Bookkeeping only</option><option>Payroll only</option><option>Automation, AI or dashboards</option><option>Company formation</option><option>Startup package</option><option>Not sure — need advice</option></select></div>
+      </div>
+      <div class="form-group"><label for="f-msg">Tell us about your business</label><textarea id="f-msg" placeholder="Industry, number of employees, current challenges with accounts, payroll or manual admin..."></textarea></div>
+      <button class="form-btn" type="submit">Send Enquiry →</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <div class="footer-name"><span>É</span>irim Advisory Group Ltd</div>
+    <div class="footer-sub">Dublin, Ireland · info@eirim.ie</div>
+  </div>
+  <ul class="footer-links">
+    <li><a href="#divisions">Services</a></li>
+    <li><a href="#showcase">Automation</a></li>
+    <li><a href="#app">App</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#firm">The Firm</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="footer-copy">© 2026 Éirim Advisory Group Ltd<br>Registered in Ireland · CRO No. ——</div>
+</footer>
+
+<script>
+const nav = document.getElementById('site-nav');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 60) nav.classList.add('scrolled'); else nav.classList.remove('scrolled');
+  // switch to light chrome once past the dark hero
+  const hero = document.getElementById('home');
+  if (hero && window.scrollY > hero.offsetHeight - 80) nav.classList.add('light'); else nav.classList.remove('light');
+});
+const revealObs = new IntersectionObserver((es) => {
+  es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); } });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+// tabs (shared for divisions + packages)
+document.querySelectorAll('.tabbar').forEach(bar => {
+  bar.querySelectorAll('.tabbtn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const scope = bar.parentElement;
+      bar.querySelectorAll('.tabbtn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      btn.classList.add('active'); btn.setAttribute('aria-selected','true');
+      scope.querySelectorAll(':scope > .tabpanel').forEach(p => p.classList.remove('active'));
+      const target = scope.querySelector('#tab-' + btn.dataset.tab);
+      if (target) target.classList.add('active');
+    });
+  });
+});
+
+// ── cinematic hero: count-ups, replay, parallax ──
+const cine = document.querySelector('.cine');
+const counts = cine ? cine.querySelectorAll('.count') : [];
+let countTimers = [];
+function runCounts(){
+  countTimers.forEach(t=>clearTimeout(t));
+  countTimers = [];
+  counts.forEach(el=>{
+    const to = parseFloat(el.dataset.to), pre = el.dataset.prefix||'', suf = el.dataset.suffix||'';
+    el.textContent = pre + '0' + suf;
+    // ledger total starts ~4.6s, dashboard ~5.9s
+    const delay = el.closest('.ledger-set') ? 4600 : 5900;
+    countTimers.push(setTimeout(()=>{
+      const dur=1200, step=16, inc=to/(dur/step); let cur=0;
+      const iv=setInterval(()=>{
+        cur=Math.min(cur+inc,to);
+        el.textContent=pre+Math.round(cur).toLocaleString()+suf;
+        if(cur>=to) clearInterval(iv);
+      },step);
+    }, delay));
+  });
+}
+const motionOK = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (cine && motionOK){
+  cine.classList.remove('play');
+  let played = false;
+  const filmObs = new IntersectionObserver((es)=>{
+    es.forEach(e=>{
+      if(e.isIntersecting && !played){
+        played = true;
+        cine.classList.add('play');
+        runCounts();
+        filmObs.unobserve(cine);
+      }
+    });
+  },{threshold:0.35});
+  filmObs.observe(cine);
+  document.getElementById('replay').addEventListener('click',()=>{
+    cine.classList.remove('play');
+    void cine.offsetWidth; // reflow
+    cine.classList.add('play');
+    runCounts();
+  });
+  // parallax
+  const stage=document.getElementById('stage');
+  cine.addEventListener('mousemove',e=>{
+    const r=cine.getBoundingClientRect();
+    const dx=(e.clientX-r.left)/r.width-.5, dy=(e.clientY-r.top)/r.height-.5;
+    stage.querySelectorAll('.set').forEach(s=>{
+      const d=parseFloat(s.dataset.depth||8);
+      s.style.marginLeft=(dx*d)+'px';
+      s.style.marginTop=(dy*d)+'px';
+    });
+  });
+  cine.addEventListener('mouseleave',()=>{
+    stage.querySelectorAll('.set').forEach(s=>{s.style.marginLeft='';s.style.marginTop='';});
+  });
+} else if (cine) {
+  counts.forEach(el=>{
+    el.textContent=(el.dataset.prefix||'')+parseFloat(el.dataset.to).toLocaleString()+(el.dataset.suffix||'');
+  });
+}
+
+// ── hero service rotator ──
+const grot = document.getElementById('grot');
+if (grot && motionOK){
+  const words = ['Automation & AI','Power BI Dashboards','Startups','Growth Engineering','Recruitment Advisory'];
+  let wi = 0;
+  setInterval(()=>{
+    grot.classList.add('swap');
+    setTimeout(()=>{
+      wi = (wi+1) % words.length;
+      grot.textContent = words[wi];
+      grot.classList.remove('swap');
+    }, 360);
+  }, 2600);
+}
+</script>
+</body>
+</html>
